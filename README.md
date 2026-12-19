@@ -799,6 +799,6 @@ MIT
 </p>
 
 <p align="center">
-  Built by <strong>Mayank Batra</strong> · Student of National Institute of Technology, Warangal<br>
-  <a href="https://www.linkedin.com/in/mayank-batra-821b10365/">LinkedIn</a> · <a href="https://github.com/batramayank106/Multi-Agent-Resume-Analyzer">GitHub</a>
+  Built by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
+  <a href="https://www.linkedin.com/in/pintu-kumar-01072004nitw/">LinkedIn</a> · <a href="https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git(https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git)">GitHub</a>
 </p>
