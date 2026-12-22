@@ -1,8 +1,8 @@
 # CV Chacha — Multi-Agent Resume Analyzer Wiki
 
-*Customized by Pintu Kumar · Original project created by Mayank Batra*
+*Maintained and customized by Pintu Kumar*
 
-[LinkedIn](https://www.linkedin.com/in/mayank-batra-821b10365/) · [GitHub](https://github.com/batramayank106/Multi-Agent-Resume-Analyzer)
+[My GitHub Repository](https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser) · [Upstream Project](https://github.com/batramayank106/Multi-Agent-Resume-Analyzer)
 
 ---
 
@@ -16,19 +16,19 @@ CV Chacha is a multi-agent resume intelligence platform that uses 12 specialized
 
 ### System Architecture
 
-![System Architecture](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/System%20Architecture%20-%20White%20Background.png)
+![System Architecture](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/System%20Architecture%20-%20White%20Background.png)
 
 *High-level overview of the backend, frontend, agent pipeline, and database layers.*
 
 ### LangGraph Workflow
 
-![LangGraph Workflow](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/Langgraph%20workflow%20-%20white%20background.png)
+![LangGraph Workflow](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/Langgraph%20workflow%20-%20white%20background.png)
 
 *Sequential 12-agent pipeline with typed state passing and error isolation.*
 
 ### Agent Communication
 
-![Agent Communication](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/Agent%20Communication.png)
+![Agent Communication](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/Agent%20Communication.png)
 
 *How agents read from and write to the shared AgentState during execution.*
 
@@ -56,13 +56,13 @@ Resume + JD
 
 | | |
 |---|---|
-| ![Main Login Page](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Main%20Login%20Page.png) | ![Login Page after login](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Login%20Page%20after%20login.png) |
+| ![Main Login Page](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Main%20Login%20Page.png) | ![Login Page after login](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Login%20Page%20after%20login.png) |
 
 The app uses JWT-based authentication with bcrypt password hashing. Users register, log in, and receive access + refresh tokens. The super admin can manage users from the admin panel.
 
 | | |
 |---|---|
-| ![Dashboard](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Dashboard%20Page.png) |
+| ![Dashboard](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Dashboard%20Page.png) |
 
 The dashboard shows model capabilities, agent pipeline status, and quick action buttons. The sidebar provides navigation to all 21 pages.
 
@@ -77,9 +77,9 @@ The dashboard shows model capabilities, agent pipeline status, and quick action 
 
 ### 2. ATS Analysis
 
-![ATS Analysis](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/ATS%20Analysis.png)
+![ATS Analysis](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/ATS%20Analysis.png)
 
-![ATS Analysis - Part 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/ATS%20Analysis%20-%20Part-2.png)
+![ATS Analysis - Part 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/ATS%20Analysis%20-%20Part-2.png)
 
 The ATS page displays the overall score with a gauge chart, per-category breakdown with evidence trail, and animated score reveal.
 
@@ -88,7 +88,7 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 - **Evaluates:** Readability, impact, action-verb density, leadership signals, communication clarity
 - **Output:** `recruiter_score` (0-100), `decision` (PASS/REJECT), `confidence`, `reasoning`
 
-![Recruiter Review](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Recruiter%20Review.png)
+![Recruiter Review](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Recruiter%20Review.png)
 
 ### 4. Hiring Manager Review (`agents/hiring_manager_agent.py`)
 - **Type:** LLM
@@ -97,7 +97,7 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 
 | | |
 |---|---|
-| ![Hiring Manager Part 1](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Hiring%20Manger%20Part-1.png) | ![Hiring Manager Part 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Hiring%20Manager%20Part%202.png) |
+| ![Hiring Manager Part 1](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Hiring%20Manger%20Part-1.png) | ![Hiring Manager Part 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Hiring%20Manager%20Part%202.png) |
 
 ### 5. Recruiter Simulator (`agents/simulator_agent.py`)
 - **Type:** 3 LLM calls in one node
@@ -106,8 +106,8 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 
 | | |
 |---|---|
-| ![Simulator Part 1](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Recruiter%20Simulator-Part-1.png) | ![Simulator Part 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Recruiter%20Simulator%20-2.png) |
-| ![Simulator Part 3](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Recruiter%20Simulator%20-3.png) | |
+| ![Simulator Part 1](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Recruiter%20Simulator-Part-1.png) | ![Simulator Part 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Recruiter%20Simulator%20-2.png) |
+| ![Simulator Part 3](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Recruiter%20Simulator%20-3.png) | |
 
 ### 6. Skill Gap Analysis (`agents/skill_gap_agent.py`)
 - **Type:** LLM
@@ -116,8 +116,8 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 
 | | |
 |---|---|
-| ![Skill Gap 1](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Skill%20Gap%20-1.png) | ![Skill Gap 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Skill%20Gap%20-2.png) |
-| ![Skill Gap 3](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Skill%20Gap%20-3.png) | ![Skill Gap After Fix](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Skill%20Gap%20Analysis%20-%20After%20Fixing%20Resume%20according%20to%20some%20recommendation.png) |
+| ![Skill Gap 1](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Skill%20Gap%20-1.png) | ![Skill Gap 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Skill%20Gap%20-2.png) |
+| ![Skill Gap 3](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Skill%20Gap%20-3.png) | ![Skill Gap After Fix](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Skill%20Gap%20Analysis%20-%20After%20Fixing%20Resume%20according%20to%20some%20recommendation.png) |
 
 ### 7. Truthfulness Validation (`agents/truthfulness_agent.py`)
 - **Type:** LLM
@@ -131,7 +131,7 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 
 | | |
 |---|---|
-| ![Company Insights 1](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Company%20insights%20-1.png) | ![Company Insights 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Company%20insights%20-2.png) |
+| ![Company Insights 1](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Company%20insights%20-1.png) | ![Company Insights 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Company%20insights%20-2.png) |
 
 ### 9. Salary Estimation (`agents/salary_agent.py`)
 - **Type:** LLM
@@ -144,7 +144,7 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 - **Output:** `rewritten_resume`, `suggestions_summary`
 - **Constraint:** Content-only changes; never fabricates skills or experience
 
-![Resume Optimizer](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resume%20Optimizer.png)
+![Resume Optimizer](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resume%20Optimizer.png)
 
 ### 11. Interview Prep (`agents/interview_agent.py`)
 - **Type:** LLM
@@ -153,7 +153,7 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 
 | | |
 |---|---|
-| ![Interview Prep](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Interview%20Preparation.png) | ![Interview with Project Link](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Interview%20Prep%20-%20with%20a%20project%20link.png) |
+| ![Interview Prep](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Interview%20Preparation.png) | ![Interview with Project Link](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Interview%20Prep%20-%20with%20a%20project%20link.png) |
 
 ### 12. Famous Questions (`agents/famous_questions_agent.py`)
 - **Type:** LLM
@@ -169,7 +169,7 @@ The ATS page displays the overall score with a gauge chart, per-category breakdo
 
 ## LLM Fallback Chain
 
-![LLM Fallback Chain](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/LLM%20Fallback.png)
+![LLM Fallback Chain](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/LLM%20Fallback.png)
 
 1. **Groq Cloud** (tried first if `GROQ_API_KEY` is set) — llama-3.3-70b-versatile, free tier
 2. **Hugging Face Inference API** (fallback when Groq unavailable)
@@ -184,8 +184,8 @@ Set `PREFER_OLLAMA=true` to promote Ollama to first fallback. GPU offloading via
 
 | | |
 |---|---|
-| ![AI Engineering Insights](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/AI%20engnieering%20insights.png) | ![Insights 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/insights-2.png) |
-| ![Insights 3](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/insights-3.png) | ![Insights 4](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/insights-4.png) |
+| ![AI Engineering Insights](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/AI%20engnieering%20insights.png) | ![Insights 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/insights-2.png) |
+| ![Insights 3](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/insights-3.png) | ![Insights 4](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/insights-4.png) |
 
 ---
 
@@ -193,11 +193,11 @@ Set `PREFER_OLLAMA=true` to promote Ollama to first fallback. GPU offloading via
 
 ### Resume Generator
 
-![Resume Generator](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resume%20Generator.png)
+![Resume Generator](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resume%20Generator.png)
 
 ### Resume Library (Encrypted Storage)
 
-![Resume Library](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resume%20Library.png)
+![Resume Library](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resume%20Library.png)
 
 Files uploaded to the resume library are encrypted at rest using Fernet symmetric encryption.
 
@@ -205,16 +205,16 @@ Files uploaded to the resume library are encrypted at rest using Fernet symmetri
 
 | | |
 |---|---|
-| ![Resume Vault](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resume%20Vault.png) | ![Vault Analytics](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Vault%20Analytics.png) |
-| ![Vault Analytics 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/vault%20analytics%20-2.png) | ![Vault Analytics 3](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/vault%20analytics%20-3.png) |
+| ![Resume Vault](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resume%20Vault.png) | ![Vault Analytics](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Vault%20Analytics.png) |
+| ![Vault Analytics 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/vault%20analytics%20-2.png) | ![Vault Analytics 3](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/vault%20analytics%20-3.png) |
 
 ### Resume Version Comparison
 
 | | |
 |---|---|
-| ![Resume Version](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resume%20Version.png) | ![Resume Version 1](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/resume%20version-1.png) |
-| ![Resume Version 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/resume%20version%20-2.png) | ![Version Comparison](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resumer%20Version%20Comparison.png) |
-| ![Manual Compare](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resum%20Version-Manual%20Compare.png) | |
+| ![Resume Version](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resume%20Version.png) | ![Resume Version 1](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/resume%20version-1.png) |
+| ![Resume Version 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/resume%20version%20-2.png) | ![Version Comparison](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resumer%20Version%20Comparison.png) |
+| ![Manual Compare](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resum%20Version-Manual%20Compare.png) | |
 
 ---
 
@@ -222,8 +222,8 @@ Files uploaded to the resume library are encrypted at rest using Fernet symmetri
 
 | | |
 |---|---|
-| ![Chatbot 1](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/resume%20chatbot%20-1.png) | ![Chatbot 2](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/resume%20chatbot%20-2.png) |
-| ![Chatbot 3](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Resume%20Chatbot-3.png) | |
+| ![Chatbot 1](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/resume%20chatbot%20-1.png) | ![Chatbot 2](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/resume%20chatbot%20-2.png) |
+| ![Chatbot 3](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Resume%20Chatbot-3.png) | |
 
 The chatbot uses a RAG pipeline — ChromaDB vector store + BGE embeddings + cross-encoder reranking — to answer questions about the analyzed resume.
 
@@ -233,7 +233,7 @@ The chatbot uses a RAG pipeline — ChromaDB vector store + BGE embeddings + cro
 
 | | |
 |---|---|
-| ![Admin Dashboard](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Admin%20Dashboard.png) | ![Security Status](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/screenshots/Admin%20Dashboard%20-%20Security%20Status.png) |
+| ![Admin Dashboard](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Admin%20Dashboard.png) | ![Security Status](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/screenshots/Admin%20Dashboard%20-%20Security%20Status.png) |
 
 The admin panel provides user management (create, disable, delete), audit log viewer, rate-limit monitoring, and security status overview.
 
@@ -241,7 +241,7 @@ The admin panel provides user management (create, disable, delete), audit log vi
 
 ## Tech Stack
 
-![RAG Pipeline](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/Rag%20Pipeline.png)
+![RAG Pipeline](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/Rag%20Pipeline.png)
 
 | Layer | Technology |
 |-------|-----------|
@@ -259,11 +259,11 @@ The admin panel provides user management (create, disable, delete), audit log vi
 
 ## Quick Start
 
-![Resume Analysis Flow](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/Resume%20Analysis%20FLow.png)
+![Resume Analysis Flow](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/Resume%20Analysis%20FLow.png)
 
 ```bash
-git clone https://github.com/batramayank106/Multi-Agent-Resume-Analyzer.git
-cd Multi-Agent-Resume-Analyzer
+git clone https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git
+cd multi-agent-resume-analyser
 pip install -r requirements.txt
 cp .env.example .env
 
@@ -351,15 +351,15 @@ Open **http://localhost:8501**.
 
 ## Database Schema
 
-![ER Diagram](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/ER%20Diagram.png)
+![ER Diagram](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/ER%20Diagram.png)
 
-![Database Design](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/Database%20Design.png)
+![Database Design](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/Database%20Design.png)
 
 ---
 
 ## Security Architecture
 
-![Security Middleware](https://raw.githubusercontent.com/batramayank106/Multi-Agent-Resume-Analyzer/main/diagrams/Security%20Middlewarw.png)
+![Security Middleware](https://raw.githubusercontent.com/Pintu-KumarNITW/multi-agent-resume-analyser/main/diagrams/Security%20Middlewarw.png)
 
 ---
 
@@ -386,4 +386,4 @@ MIT License — see [LICENSE](LICENSE).
 
 ---
 
-*Generated by CV Chacha — https://github.com/batramayank106/Multi-Agent-Resume-Analyzer*
+*Maintained and customized by Pintu Kumar · Upstream project: [CV Chacha](https://github.com/batramayank106/Multi-Agent-Resume-Analyzer)*
