@@ -790,8 +790,6 @@ If you're working on something similar, I hope this project helps — even if it
 
 MIT
 
-Original project credit: This repository builds on the open-source CV Chacha project by Mayank Batra. See the included `LICENSE` file for license terms.
-
 ---
 
 <p align="center">
