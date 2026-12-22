@@ -795,6 +795,6 @@ If you're working on something similar, I hope this project helps — even if it
 </p>
 
 <p align="center">
-  Project maintained by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
+  Project by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
   <a href="https://www.linkedin.com/in/pintu-kumar-01072004nitw/">LinkedIn</a> · <a href="https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser">GitHub</a>
 </p>
