@@ -1,6 +1,6 @@
 # CV Chacha — Multi-Agent Resume Analyzer Wiki
 
-*Maintained and customized by Pintu Kumar*
+*Customized by Pintu Kumar*
 
 [My GitHub Repository](https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser) · [Upstream Project](https://github.com/batramayank106/Multi-Agent-Resume-Analyzer)
 
@@ -386,4 +386,4 @@ MIT License — see [LICENSE](LICENSE).
 
 ---
 
-*Maintained and customized by Pintu Kumar · Upstream project: [CV Chacha](https://github.com/batramayank106/Multi-Agent-Resume-Analyzer)*
+*Customized by Pintu Kumar · Based on upstream project: [CV Chacha](https://github.com/batramayank106/Multi-Agent-Resume-Analyzer)*
