@@ -787,6 +787,11 @@ If you're working on something similar, I hope this project helps — even if it
 ---
 
 ## License
+
+This repository is based on the open-source CV Chacha — Multi-Agent Resume Analyzer project by Mayank Batra. The original MIT license and applicable notices are retained in the `LICENSE` file. This repository is maintained by Pintu Kumar.
+
+MIT
+
 <p align="center">
   <sub>Built with Streamlit, FastAPI, LangGraph, ChromaDB, Groq, and Hugging Face Inference API</sub><br>
   <sub>Designed as a portfolio project demonstrating production-grade AI engineering</sub><br>
@@ -795,5 +800,5 @@ If you're working on something similar, I hope this project helps — even if it
 
 <p align="center">
   Project maintained by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
-  <a href="https://www.linkedin.com/in/pintu-kumar-01072004nitw/">LinkedIn</a> · <a href="https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git(https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git)">GitHub</a>
+  <a href="https://www.linkedin.com/in/pintu-kumar-01072004nitw/">LinkedIn</a> · <a href="https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser">GitHub</a>
 </p>
