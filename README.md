@@ -80,7 +80,7 @@ Then open **http://localhost:8501** in your browser.
 
 ## Why This Project Matters
 
-Most AI portfolio projects are single-model chatbots or simple RAG demos. **CV Chacha is different.** It's a complete, multi-agent AI system that mirrors how real enterprises deploy LLMs — with orchestration, fallbacks, explainability, and a polished UX. This project demonstrates:
+Most AI portfolio projects are single-model chatbots or simple RAG demos. **Multi-Agent Resume Analyzer is different.** It's a complete, multi-agent AI system that mirrors how real enterprises deploy LLMs — with orchestration, fallbacks, explainability, and a polished UX. This project demonstrates:
 
 | Skill | Demonstrated By |
 |-------|----------------|
@@ -98,7 +98,7 @@ Most AI portfolio projects are single-model chatbots or simple RAG demos. **CV C
 
 ## The 12-Agent Pipeline
 
-CV Chacha orchestrates **12 specialized agents** in a sequential LangGraph pipeline. Each agent receives the full shared state and contributes structured outputs:
+Multi-Agent Resume Analyzer orchestrates **12 specialized agents** in a sequential LangGraph pipeline. Each agent receives the full shared state and contributes structured outputs:
 
 ```
 Resume + JD
@@ -369,7 +369,7 @@ The system is documented with 5 architecture diagrams. Source PNG files are in [
 
 ## Resume Vault & Analysis History
 
-The **Resume Vault** transforms CV Chacha from a one-time ATS checker into a persistent **Resume Intelligence Platform**.
+The **Resume Vault** transforms Multi-Agent Resume Analyzer from a one-time ATS checker into a persistent **Resume Intelligence Platform**.
 
 ### How It Works
 
@@ -408,7 +408,7 @@ User
 
 ## Security Features
 
-CV Chacha implements production-inspired security suitable for a portfolio-grade AI platform:
+Multi-Agent Resume Analyzer implements production-inspired security suitable for a portfolio-grade AI platform:
 
 ### Authentication
 - **bcrypt password hashing** — never store plaintext passwords
@@ -590,7 +590,7 @@ If you want to run without any cloud API keys, use Ollama for fully local infere
 ollama serve
 ```
 
-**4. Configure CV Chacha**
+**4. Configure Multi-Agent Resume Analyzer**
 
 In your `.env` file, set:
 
@@ -617,7 +617,7 @@ python run.py all
 ## Project Structure
 
 ```
-cv-chacha  (Multi-Agent-Resume-Analyzer)/
+multi-agent-resume-analyser/
 │
 ├── agents/                  # LangGraph agents
 │   ├── graph.py             # StateGraph pipeline definition
@@ -737,7 +737,7 @@ The Groq provider is already wired in. Adding more providers is straightforward 
 
 ### What I Learned
 
-Before this project, I had pieces of knowledge — some Python, a basic understanding of LLMs, vague familiarity with Streamlit — but I had never put them together into something real. CV Chacha forced me to connect those dots.
+Before this project, I had pieces of knowledge — some Python, a basic understanding of LLMs, vague familiarity with Streamlit — but I had never put them together into something real. Multi-Agent Resume Analyzer forced me to connect those dots.
 
 On the **backend**, I learned how to structure a LangGraph pipeline with multiple agents, how to handle failures so one broken agent doesn't crash everything, and how to build an LLM manager that tries providers in order — Groq first, then Hugging Face API, then Ollama as last resort. I set up ChromaDB for vector storage, learned what chunk size and retrieval depth actually do to search quality, and wired it all together with FastAPI.
 
@@ -794,6 +794,6 @@ If you're working on something similar, I hope this project helps — even if it
 </p>
 
 <p align="center">
-  Maintained by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
+  Project maintained by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
   <a href="https://www.linkedin.com/in/pintu-kumar-01072004nitw/">LinkedIn</a> · <a href="https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git(https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git)">GitHub</a>
 </p>
