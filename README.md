@@ -32,7 +32,7 @@
 
 <br>
 
-> **Project attribution:** This repository is maintained by Pintu Kumar and is based on the open-source CV Chacha — Multi-Agent Resume Analyzer originally created by Mayank Batra. The upstream MIT license and original project credit are retained.
+> **Project:** Multi-Agent Resume Analyzer — an AI-assisted application for resume and job-description analysis.
 
 ---
 
@@ -778,7 +778,7 @@ AI tools (Claude, ChatGPT) helped too — mostly for syntax lookups, explaining 
 
 ### Why I Built This
 
-I wanted to work on a substantial AI application with multiple agents, error handling, a user interface, and deployment considerations. This customized project gave me an opportunity to study and work with those components while building on an existing open-source codebase. 
+I wanted to work on a substantial AI application with multiple agents, error handling, a user interface, and deployment considerations. Working on this application gave me an opportunity to study and work with those components in an existing open-source codebase. 
 
 Along the way, I learned that building real software is mostly debugging, reading error messages, and trying things until they work. AI tools can help, but they don't replace the hard parts. The hard parts are where the learning happens.
 
@@ -799,6 +799,6 @@ MIT
 </p>
 
 <p align="center">
-  Maintained and customized by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
+  Maintained by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
   <a href="https://www.linkedin.com/in/pintu-kumar-01072004nitw/">LinkedIn</a> · <a href="https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git(https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git)">GitHub</a>
 </p>
