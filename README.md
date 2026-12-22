@@ -787,11 +787,6 @@ If you're working on something similar, I hope this project helps — even if it
 ---
 
 ## License
-
-MIT
-
----
-
 <p align="center">
   <sub>Built with Streamlit, FastAPI, LangGraph, ChromaDB, Groq, and Hugging Face Inference API</sub><br>
   <sub>Designed as a portfolio project demonstrating production-grade AI engineering</sub><br>
