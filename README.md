@@ -32,7 +32,7 @@
 
 <br>
 
-> **Customized fork:** This copy is customized and maintained locally by Pintu Kumar. The original CV Chacha project was created by Mayank Batra; see `LICENSE` and `CUSTOMIZATION.md` for attribution.
+> **Project attribution:** This repository is maintained by Pintu Kumar and is based on the open-source CV Chacha — Multi-Agent Resume Analyzer originally created by Mayank Batra. The upstream MIT license and original project credit are retained.
 
 ---
 
@@ -40,7 +40,7 @@
 
 ```bash
 # 1. Clone
-git clone https://github.com/batramayank106/Multi-Agent-Resume-Analyzer.git
+git clone https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git
 cd Multi-Agent-Resume-Analyzer
 
 # 2. Configure secrets (edit with your own API keys)
@@ -518,7 +518,7 @@ echo "ENCRYPTION_KEY=$(python -c "from cryptography.fernet import Fernet; print(
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/batramayank106/Multi-Agent-Resume-Analyzer.git
+git clone https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git
 cd Multi-Agent-Resume-Analyzer
 
 # 2. Create .env from example (edit with your API keys)
@@ -538,7 +538,7 @@ Open **http://localhost:8501**. Upload a resume and paste a JD — analysis star
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/batramayank106/Multi-Agent-Resume-Analyzer.git
+git clone https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git
 cd Multi-Agent-Resume-Analyzer
 
 # 2. Create virtual environment
@@ -778,7 +778,7 @@ AI tools (Claude, ChatGPT) helped too — mostly for syntax lookups, explaining 
 
 ### Why I Built This
 
-I wanted to build something that went beyond the usual AI tutorial projects — something with multiple agents, real error handling, a proper UI, and deployment considerations. Something I could point to and say "I built that from start to finish." 
+I wanted to work on a substantial AI application with multiple agents, error handling, a user interface, and deployment considerations. This customized project gave me an opportunity to study and work with those components while building on an existing open-source codebase. 
 
 Along the way, I learned that building real software is mostly debugging, reading error messages, and trying things until they work. AI tools can help, but they don't replace the hard parts. The hard parts are where the learning happens.
 
@@ -799,6 +799,6 @@ MIT
 </p>
 
 <p align="center">
-  Built by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
+  Maintained and customized by <strong>PINTU KUMAR </strong> · Student of National Institute of Technology, Warangal<br>
   <a href="https://www.linkedin.com/in/pintu-kumar-01072004nitw/">LinkedIn</a> · <a href="https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git(https://github.com/Pintu-KumarNITW/multi-agent-resume-analyser.git)">GitHub</a>
 </p>
